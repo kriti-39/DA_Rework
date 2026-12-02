@@ -24,7 +24,7 @@ const CAROUSEL_IMGS = [
   { src: "/assets/new1.jpeg",   w: 148, h: 218 },  // portrait
   { src: "/assets/GP1.jpg",  w: 205, h: 142 },  // landscape
   { src: "/assets/vertical.jpeg",   w: 148, h: 180 },  // portrait short
-  { src: "/assets/concert.jpeg",    w: 196, h: 136 },  // landscape
+  { src: "/assets/purbi2.JPEG",    w: 196, h: 136 },  // landscape
   { src: "/assets/AG4.jpg",    w: 148, h: 220 },  // portrait
   { src: "/assets/T3.jpg",    w: 208, h: 148 },  // landscape
   { src: "/assets/girija.png", w: 148, h: 196 },  // portrait

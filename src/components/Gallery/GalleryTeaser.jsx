@@ -28,7 +28,7 @@ const SRCS = [
   // ── RIGHT row2 — horizontal ──
   { src: "/assets/new24.jpeg",   caption: "Moments in Music" },  // 15 H
   { src: "/assets/hh5.jpg",   caption: "Moments in Music" },  // 16 H
-  { src: "/assets/purbi2.jpeg",   caption: "Moments in Music" },  // 17 H
+  { src: "/assets/purbi2.JPEG",   caption: "Moments in Music" },  // 17 H
   // ── RIGHT row3 — vertical ──
   { src: "/assets/hv13.jpeg",  caption: "Moments in Music" },  // 18 V  ⚠ add hv13
   { src: "/assets/new23.jpeg",  caption: "Moments in Music" },  // 19 V  ⚠ add hv14

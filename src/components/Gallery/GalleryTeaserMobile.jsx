@@ -19,6 +19,7 @@ const SRCS = [
   { src: "/assets/new26.jpeg",   },  // 19 V  ⚠ add hv14
   { src: "/assets/hv15.jpeg",  },  // 20 V  ⚠ add hv15
   { src: "/assets/hv14.jpeg",  },
+  
 ];
 
 // ── LIGHTBOX ──────────────────────────────────────────────
