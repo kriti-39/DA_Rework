@@ -9,7 +9,7 @@ export const NATIONAL = [
   { name: "Bangalore",     items: ["Swar Samrat Festival", "Pt. Mallikarjun Music Festival DHWANI"] },
   { name: "Goa",           items: ["Swar Mangesh Festival", "Samrat Sangeet Sammelan"] },
   { name: "Jodhpur",       items: ["Swar–Sudha & Kalasri Sangeet Sansthan", "Mehraangad Fort Trust"] },
-  { name: "Mumbai",        items: ["National Centre for Performing Arts", "Purbi: Rang Raar aur Viraha, A Curation by Debapriya at NCPA Mumbai"] },
+  { name: "Mumbai",        items: ["Pratikatha at NMACC, Mumbai", "Purbi: Rang Raar aur Viraha, A Curation by Debapriya at NCPA Mumbai"] },
   { name: "Hyderabad",     items: ["Secunderabad Club"] },
   { name: "Ahmedabad",     items: ["Saptak"] },
   { name: "Nagpur",        items: ["Kalidas Samaroh"] },
